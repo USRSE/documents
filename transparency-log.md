@@ -19,9 +19,9 @@ necessary. This log is updated once every six months.
 
 ## Code of Conduct Reports and Responses
 
-### December 04, 2026
+### December 4, 2026
 
-Spam-like messages have continued to be reported to the Code of Conduct Committee via Slack and the contact@us-rse.org email address. The Code of Conduct Committee and Steering Committee decided for now that these spam messages should continue to be reported to the Code of Conduct Committee, however, both committees are working together on a more sustainable longterm solution. Out side of these spam reports, no other incidents have been reported and no code of conduct violations have been made since the last log update.
+Spam-like messages have continued to be reported to the Code of Conduct Committee via Slack and the contact@us-rse.org email address. The Code of Conduct Committee and Steering Committee decided for now that these spam messages should continue to be reported to the Code of Conduct Committee, however, both committees are working together on a more sustainable long-term solution. Outside of these spam reports, no other incidents have been reported and no code of conduct violations have been made since the last log update.
 
 ### April 27, 2026
 
